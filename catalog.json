@@ -1,0 +1,62 @@
+{
+ "games": [
+  {
+   "id": "thuc-tai-online",
+   "name": "THỰC TẠI ONLINE",
+   "title": "Thực Tại Online",
+   "publisher": "Team Gizvyw",
+   "genre": "Kinh dị sinh tồn Việt Nam",
+   "category": "Kinh dị",
+   "also": "Sinh tồn",
+   "players": "Chơi đơn",
+   "tag": "NỔI BẬT",
+   "desc": "Thắng về quê chịu tang mẹ ở làng Bến Vắng.",
+   "cover": "tt-cover.jpg",
+   "logo": "tt-logo.jpg",
+   "manifest": "tt-manifest.json"
+  },
+  {
+   "id": "nhac-pho-viet",
+   "name": "NHẠC PHỐ VIỆT - DEMO",
+   "title": "Nhạc Phố Việt - Demo",
+   "publisher": "Team hgthinhhne",
+   "genre": "Game âm nhạc đấu hát 1v1",
+   "category": "Âm nhạc",
+   "players": "Đấu máy / 2 người 1 máy",
+   "tag": "MỚI",
+   "desc": "Đấu hát 1v1 theo nhịp: 6 bài, 6 map, 4 nhân vật.",
+   "cover": "nhac-cover.jpg",
+   "logo": "nhac-logo.jpg",
+   "manifest": "nhac-manifest.json",
+   "version": "1.1.0",
+   "emoji": "🎤",
+   "bg": "#1b1030",
+   "about": "Đấu hát theo nhịp mũi tên.\n\nCách chơi:\n• Bấm mũi tên khi nốt chạm khung.\n• 1 người đấu với máy, hoặc 2 người chung một máy.\n• Vào “Chỉnh lời & mũi tên” để gõ chart theo lời.\n\nBản Demo: chart đi kèm là bản nháp, chưa khớp lời bài hát.",
+   "shots": [
+    "nhac-shot1.jpg",
+    "nhac-shot2.jpg"
+   ]
+  },
+  {
+   "id": "bida-pho",
+   "name": "BIDA PHỐ",
+   "title": "Bida",
+   "publisher": "Team Gizvyw",
+   "genre": "Bi-a 8 bi, 9 bi",
+   "category": "Mô phỏng",
+   "players": "Đấu máy / 1v1 / phòng 2 tab",
+   "tag": "MỚI",
+   "desc": "Bi-a 3D: kéo gậy để ngắm, kéo lực rồi thả để đánh.",
+   "cover": "bida-solo.jpg",
+   "logo": "bida-logo.jpg",
+   "manifest": "bida-manifest.json",
+   "version": "2.4.0",
+   "about": "Bàn bi-a 3D với bi lăn thật.\n\nCách chơi:\n• Kéo trên bàn để xoay cây gậy.\n• Kéo thanh gậy bên trái xuống rồi thả để đánh.\n• Chạm bi trắng góc trên để đánh xoáy.\n\nĐối thủ trong chế độ CHƠI là máy (bot).",
+   "shots": [
+    "bida-shot1.jpg",
+    "bida-shot2.jpg"
+   ],
+   "emoji": "🎱"
+  }
+ ]
+}
